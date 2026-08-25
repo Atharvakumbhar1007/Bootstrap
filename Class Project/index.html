@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Enterprise Hub | Modern Bootstrap Experience</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/main.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mynavbar" data-bs-offset="80">
+
+    <!-- Top Navigation Bar -->
+    <div class="container sticky-top pt-3 pb-2">
+        <nav class="navbar navbar-expand-lg custom-navbar" id="mynavbar">
+            <div class="container-fluid">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+                    <img src="Images/menu-bar.png" alt="Company Logo" height="42">
+                    <span class="fw-bold text-dark fs-5">Nexus<span class="text-primary">Wave</span></span>
+                </a>
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mymenu" aria-controls="mymenu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mymenu">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+                        <li class="nav-item">
+                            <a href="#home" class="nav-link active"><i class="bi bi-house me-1"></i>Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#about" class="nav-link"><i class="bi bi-info-circle me-1"></i>About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#gallery" class="nav-link"><i class="bi bi-collection-play me-1"></i>Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#team" class="nav-link"><i class="bi bi-people me-1"></i>Team</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#careers" class="nav-link"><i class="bi bi-briefcase me-1"></i>Careers</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+                        <button class="btn btn-outline-primary px-3" data-bs-toggle="modal" data-bs-target="#loginModal">
+                            <i class="bi bi-box-arrow-in-right me-1"></i>Login
+                        </button>
+                        <button class="btn btn-primary px-3" data-bs-toggle="modal" data-bs-target="#registerModal">
+                            <i class="bi bi-person-plus me-1"></i>Register
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Main Container -->
+    <main class="container mt-4" id="home">
+
+        <!-- Hero Section -->
+        <section class="hero-section mb-5 animate-fade-in">
+            <div class="row align-items-center position-relative" style="z-index: 1;">
+                <div class="col-lg-8">
+                    <span class="hero-badge mb-3">
+                        <i class="bi bi-stars text-warning"></i> Next-Gen Enterprise Portal
+                    </span>
+                    <h1 class="display-4 fw-bold text-white mb-3">
+                        Empowering Digital Growth & Collaborative Innovation
+                    </h1>
+                    <p class="lead text-light mb-4 opacity-90" style="max-width: 620px;">
+                        Connect, collaborate, and scale your business with our cutting-edge modern cloud platform. Designed for high performance, security, and seamless experiences.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <button class="btn btn-light btn-lg px-4 fw-semibold text-primary" data-bs-toggle="modal" data-bs-target="#registerModal">
+                            Get Started Free <i class="bi bi-arrow-right ms-1"></i>
+                        </button>
+                        <a href="#about" class="btn btn-outline-light btn-lg px-4">
+                            Explore Features
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 d-none d-lg-block text-center">
+                    <img src="Images/navbar.png" alt="Platform Overview" class="img-fluid rounded-4 shadow-lg p-2 bg-white bg-opacity-10 border border-white border-opacity-25" style="max-height: 260px;">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-4">
+            <div class="d-flex align-items-center justify-content-between mb-4">
+                <div>
+                    <h6 class="text-primary text-uppercase fw-bold mb-1">Our Core Pillars</h6>
+                    <h2 class="fw-bold mb-0">About Our Organization</h2>
+                </div>
+                <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill d-none d-md-inline-block">
+                    Established 2026
+                </span>
+            </div>
+
+            <div class="row g-4">
+                <!-- What We Do -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="d-flex sub-section h-100 align-items-start">
+                        <div class="sub-section-icon shadow-sm">
+                            <img src="Images/help (1).png" alt="What We Do">
+                        </div>
+                        <div class="sub-section-content">
+                            <h3>What We Do</h3>
+                            <p>We build robust web solutions, intuitive cloud interfaces, and intelligent automated workflows that transform business productivity.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Our Mission -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="d-flex sub-section h-100 align-items-start">
+                        <div class="sub-section-icon shadow-sm" style="background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%); border-color: #fbcfe8; color: #db2777;">
+                            <img src="Images/leadership.png" alt="Our Mission">
+                        </div>
+                        <div class="sub-section-content">
+                            <h3>Our Mission</h3>
+                            <p>To empower engineers and enterprises with responsive, accessible, and high-performance digital tools that scale globally without friction.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Our Goals -->
+                <div class="col-lg-4 col-md-12">
+                    <div class="d-flex sub-section h-100 align-items-start">
+                        <div class="sub-section-icon shadow-sm" style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-color: #bbf7d0; color: #16a34a;">
+                            <img src="Images/seo.png" alt="Our Goals">
+                        </div>
+                        <div class="sub-section-content">
+                            <h3>Our Strategic Goals</h3>
+                            <p>Delivering 99.99% uptime, zero-friction containerized deployments, and state-of-the-art responsive UX across every device.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Music / Media Gallery Section -->
+        <section id="gallery" class="py-5">
+            <div class="d-flex align-items-center justify-content-between mb-4">
+                <div>
+                    <h6 class="text-primary text-uppercase fw-bold mb-1">Visual Experience</h6>
+                    <h2 class="fw-bold mb-0">Multimedia & Creative Gallery</h2>
+                </div>
+                <div class="d-flex gap-2">
+                    <button class="btn btn-outline-secondary btn-sm rounded-circle" data-bs-target="#myslider" data-bs-slide="prev" aria-label="Previous Slide">
+                        <i class="bi bi-chevron-left"></i>
+                    </button>
+                    <button class="btn btn-outline-secondary btn-sm rounded-circle" data-bs-target="#myslider" data-bs-slide="next" aria-label="Next Slide">
+                        <i class="bi bi-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-carousel">
+                <div id="myslider" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4500">
+                    <!-- Carousel Indicators -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#myslider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#myslider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#myslider" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#myslider" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    </div>
+
+                    <!-- Carousel Items -->
+                    <div class="carousel-inner">
+                        <div class="carousel-item bg-img bg-std active" style="background-image: url('Images/image1.webp');">
+                            <div class="carousel-overlay">
+                                <h3 class="fw-bold text-white mb-1">Acoustic Resonance & Stage Design</h3>
+                                <p class="text-light opacity-90 mb-0">Immersive studio environments engineered for top-tier audio production.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item bg-img bg-std" style="background-image: url('Images/image2.webp');">
+                            <div class="carousel-overlay">
+                                <h3 class="fw-bold text-white mb-1">Live Concerts & Stadium Lighting</h3>
+                                <p class="text-light opacity-90 mb-0">Synchronized lighting rigs creating unforgettable live performance spectacles.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item bg-img bg-std" style="background-image: url('Images/image3.webp');">
+                            <div class="carousel-overlay">
+                                <h3 class="fw-bold text-white mb-1">Studio Mixing & Synthesis</h3>
+                                <p class="text-light opacity-90 mb-0">Precision sound mixing consoles and cutting-edge digital workstations.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item bg-img bg-std" style="background-image: url('Images/image4.webp');">
+                            <div class="carousel-overlay">
+                                <h3 class="fw-bold text-white mb-1">Global Broadcast & Performance</h3>
+                                <p class="text-light opacity-90 mb-0">Low-latency live streaming reaching millions of listeners globally.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#myslider" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#myslider" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Meet The Staff Section -->
+        <section id="team" class="py-5">
+            <div class="text-center mb-5">
+                <h6 class="text-primary text-uppercase fw-bold mb-1">Leadership</h6>
+                <h2 class="fw-bold mb-2">Meet Our Leadership Team</h2>
+                <p class="text-muted mx-auto" style="max-width: 540px;">
+                    Seasoned industry veterans guiding strategy, technology innovation, and people-first culture.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Member 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="team-card">
+                        <div class="team-card-img" style="background-image: url('Images/pass1.jpg');">
+                            <span class="team-badge">Executive</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="team-role">General Manager</div>
+                            <h4 class="card-title fw-bold mb-2">Alexander Wright</h4>
+                            <p class="card-text text-secondary mb-3">
+                                Over 15 years driving operational excellence, digital transformation, and cross-functional enterprise growth.
+                            </p>
+                            <div class="d-flex gap-2 text-primary">
+                                <a href="#" class="text-secondary hover-primary"><i class="bi bi-linkedin fs-5"></i></a>
+                                <a href="#" class="text-secondary hover-primary ms-2"><i class="bi bi-twitter-x fs-5"></i></a>
+                                <a href="#" class="text-secondary hover-primary ms-2"><i class="bi bi-envelope fs-5"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="team-card">
+                        <div class="team-card-img" style="background-image: url('Images/pass2.jpg');">
+                            <span class="team-badge">Engineering</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="team-role">IT Team Lead</div>
+                            <h4 class="card-title fw-bold mb-2">Sophia Martinez</h4>
+                            <p class="card-text text-secondary mb-3">
+                                Cloud architect and DevOps specialist passionate about scalable microservices, containerization, and security.
+                            </p>
+                            <div class="d-flex gap-2 text-primary">
+                                <a href="#" class="text-secondary hover-primary"><i class="bi bi-linkedin fs-5"></i></a>
+                                <a href="#" class="text-secondary hover-primary ms-2"><i class="bi bi-github fs-5"></i></a>
+                                <a href="#" class="text-secondary hover-primary ms-2"><i class="bi bi-envelope fs-5"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="col-lg-4 col-md-6 mx-auto">
+                    <div class="team-card">
+                        <div class="team-card-img" style="background-image: url('Images/pass3.jpg');">
+                            <span class="team-badge">People & Culture</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="team-role">HR Manager</div>
+                            <h4 class="card-title fw-bold mb-2">Emily Chen</h4>
+                            <p class="card-text text-secondary mb-3">
+                                Championing inclusive workplace culture, leadership development, and strategic talent acquisition globally.
+                            </p>
+                            <div class="d-flex gap-2 text-primary">
+                                <a href="#" class="text-secondary hover-primary"><i class="bi bi-linkedin fs-5"></i></a>
+                                <a href="#" class="text-secondary hover-primary ms-2"><i class="bi bi-chat-quote fs-5"></i></a>
+                                <a href="#" class="text-secondary hover-primary ms-2"><i class="bi bi-envelope fs-5"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Careers / Roles & Salary Table Section -->
+        <section id="careers" class="py-5">
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+                <div>
+                    <h6 class="text-primary text-uppercase fw-bold mb-1">Career Opportunities</h6>
+                    <h2 class="fw-bold mb-0">Open Positions & Compensation</h2>
+                </div>
+                <div class="input-group" style="max-width: 280px;">
+                    <span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-muted"></i></span>
+                    <input type="text" id="roleSearchInput" class="form-control border-start-0" placeholder="Filter positions...">
+                </div>
+            </div>
+
+            <div class="table-card">
+                <div class="table-responsive">
+                    <table class="table table-custom align-middle" id="rolesTable">
+                        <thead>
+                            <tr>
+                                <th scope="col" style="width: 80px;">Sr No</th>
+                                <th scope="col">Job Title / Role</th>
+                                <th scope="col">Annual Compensation (₹)</th>
+                                <th scope="col">Core Responsibilities</th>
+                                <th scope="col" class="text-end">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="fw-semibold text-muted">01</td>
+                                <td>
+                                    <div class="fw-bold text-dark">Software Developer</div>
+                                    <span class="badge bg-light text-secondary border">Engineering</span>
+                                </td>
+                                <td><span class="salary-badge">₹4,00,000 - ₹8,00,000</span></td>
+                                <td class="text-secondary">Develop, test, and maintain cloud-native web applications and REST APIs.</td>
+                                <td class="text-end">
+                                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#registerModal">Apply</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold text-muted">02</td>
+                                <td>
+                                    <div class="fw-bold text-dark">Data Analyst</div>
+                                    <span class="badge bg-light text-secondary border">Analytics</span>
+                                </td>
+                                <td><span class="salary-badge">₹3,50,000 - ₹7,00,000</span></td>
+                                <td class="text-secondary">Analyze complex business datasets, build dashboards, and extract insights.</td>
+                                <td class="text-end">
+                                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#registerModal">Apply</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold text-muted">03</td>
+                                <td>
+                                    <div class="fw-bold text-dark">HR Executive</div>
+                                    <span class="badge bg-light text-secondary border">Human Resources</span>
+                                </td>
+                                <td><span class="salary-badge">₹2,50,000 - ₹5,00,000</span></td>
+                                <td class="text-secondary">Manage candidate recruitment cycles, onboarding, and employee wellness.</td>
+                                <td class="text-end">
+                                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#registerModal">Apply</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold text-muted">04</td>
+                                <td>
+                                    <div class="fw-bold text-dark">Marketing Manager</div>
+                                    <span class="badge bg-light text-secondary border">Growth</span>
+                                </td>
+                                <td><span class="salary-badge">₹6,00,000 - ₹12,00,000</span></td>
+                                <td class="text-secondary">Plan and execute multi-channel digital campaigns and brand positioning.</td>
+                                <td class="text-end">
+                                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#registerModal">Apply</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold text-muted">05</td>
+                                <td>
+                                    <div class="fw-bold text-dark">UI/UX Designer</div>
+                                    <span class="badge bg-light text-secondary border">Product Design</span>
+                                </td>
+                                <td><span class="salary-badge">₹4,50,000 - ₹9,00,000</span></td>
+                                <td class="text-secondary">Create wireframes, interactive Figma prototypes, and refined design systems.</td>
+                                <td class="text-end">
+                                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#registerModal">Apply</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold text-muted">06</td>
+                                <td>
+                                    <div class="fw-bold text-dark">Accountant</div>
+                                    <span class="badge bg-light text-secondary border">Finance</span>
+                                </td>
+                                <td><span class="salary-badge">₹3,00,000 - ₹6,00,000</span></td>
+                                <td class="text-secondary">Manage financial audits, taxation reports, and corporate accounts ledger.</td>
+                                <td class="text-end">
+                                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#registerModal">Apply</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h5 class="modal-title fw-bold" id="loginModalLabel">
+                            <i class="bi bi-shield-lock me-2"></i>Account Login
+                        </h5>
+                        <small class="text-light opacity-75">Sign in to access your dashboard</small>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="loginForm" novalidate>
+                        <!-- Email Input -->
+                        <div class="mb-3">
+                            <label for="loginEmail" class="form-label fw-semibold">Email address</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light"><i class="bi bi-envelope"></i></span>
+                                <input type="email" class="form-control" id="loginEmail" name="email" required placeholder="name@example.com">
+                                <div class="invalid-feedback">Please provide a valid email address.</div>
+                            </div>
+                        </div>
+
+                        <!-- Username Input -->
+                        <div class="mb-3">
+                            <label for="loginUsername" class="form-label fw-semibold">Username</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light"><i class="bi bi-person"></i></span>
+                                <input type="text" class="form-control" id="loginUsername" name="username" required placeholder="Enter username">
+                                <div class="invalid-feedback">Please choose a username.</div>
+                            </div>
+                        </div>
+
+                        <!-- Password Input -->
+                        <div class="mb-3">
+                            <label for="loginPassword" class="form-label fw-semibold">Password</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light"><i class="bi bi-key"></i></span>
+                                <input type="password" class="form-control" id="loginPassword" name="password" placeholder="Enter password" minlength="6" required>
+                                <div class="invalid-feedback">Password must be at least 6 characters long.</div>
+                            </div>
+                        </div>
+
+                        <!-- Login Type Dropdown -->
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Login Role / Portal</label>
+                            <input type="hidden" name="Itype" id="Itype" value="Customer">
+                            <div class="dropdown w-100" id="ddItype">
+                                <button class="btn btn-outline-secondary dropdown-toggle w-100 text-start d-flex justify-content-between align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span id="selectedRoleText">Customer Account</span>
+                                </button>
+                                <ul class="dropdown-menu w-100 shadow-sm">
+                                    <li><a class="dropdown-item active" href="#" data-itype="Customer"><i class="bi bi-person-badge me-2"></i>Customer Account</a></li>
+                                    <li><a class="dropdown-item" href="#" data-itype="Sales"><i class="bi bi-graph-up me-2"></i>Sales Representative</a></li>
+                                    <li><a class="dropdown-item" href="#" data-itype="Admin"><i class="bi bi-shield-check me-2"></i>System Administrator</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Remember Me -->
+                        <div class="form-check mb-4">
+                            <input type="checkbox" class="form-check-input" id="rememberMe" name="rememberMe">
+                            <label class="form-check-label text-secondary" for="rememberMe">
+                                Keep me logged in for 30 days
+                            </label>
+                        </div>
+
+                        <!-- Success Alert -->
+                        <div id="loginAlert" class="alert alert-success d-none d-flex align-items-center gap-2" role="alert">
+                            <i class="bi bi-check-circle-fill fs-5"></i>
+                            <div>Login successful! Redirecting to dashboard...</div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="d-flex justify-content-between align-items-center mt-4">
+                            <span class="text-muted small">No account? <a href="#" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#registerModal">Register here</a></span>
+                            <button class="btn btn-primary px-4" type="submit" id="loginSubmitBtn">
+                                <i class="bi bi-box-arrow-in-right me-1"></i>Sign In
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Registration Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h5 class="modal-title fw-bold" id="registerModalLabel">
+                            <i class="bi bi-person-plus me-2"></i>Create New Account
+                        </h5>
+                        <small class="text-light opacity-75">Join our platform in seconds</small>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="registrationModalForm" novalidate>
+                        <!-- Name Row -->
+                        <div class="row g-2 mb-3">
+                            <div class="col-6">
+                                <label class="form-label fw-semibold">First Name</label>
+                                <input type="text" class="form-control" placeholder="First name" required>
+                                <div class="invalid-feedback">Required</div>
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label fw-semibold">Last Name</label>
+                                <input type="text" class="form-control" placeholder="Last name" required>
+                                <div class="invalid-feedback">Required</div>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Email Address</label>
+                            <input type="email" class="form-control" placeholder="name@company.com" required>
+                            <div class="invalid-feedback">Please enter a valid email.</div>
+                        </div>
+
+                        <!-- Password -->
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Password</label>
+                            <input type="password" class="form-control" placeholder="Minimum 6 characters" minlength="6" required>
+                            <div class="invalid-feedback">Must be at least 6 characters.</div>
+                        </div>
+
+                        <!-- Contact & Gender -->
+                        <div class="row g-2 mb-3">
+                            <div class="col-7">
+                                <label class="form-label fw-semibold">Contact Number</label>
+                                <input type="tel" class="form-control" placeholder="+91 98765 43210" required>
+                                <div class="invalid-feedback">Required</div>
+                            </div>
+                            <div class="col-5">
+                                <label class="form-label fw-semibold">Gender</label>
+                                <select class="form-select" required>
+                                    <option value="" selected disabled>Select</option>
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                                <div class="invalid-feedback">Required</div>
+                            </div>
+                        </div>
+
+                        <!-- Agree Terms -->
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                            <label class="form-check-label text-secondary small" for="agreeTerms">
+                                I agree to the <a href="#" class="text-primary">Terms of Service</a> and Privacy Policy.
+                            </label>
+                            <div class="invalid-feedback">You must agree before submitting.</div>
+                        </div>
+
+                        <!-- Success Alert -->
+                        <div id="registerAlert" class="alert alert-success d-none d-flex align-items-center gap-2" role="alert">
+                            <i class="bi bi-check-circle-fill fs-5"></i>
+                            <div>Registration successful! Welcome aboard.</div>
+                        </div>
+
+                        <!-- Standalone Page Link -->
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <a href="registration.html" class="small text-muted"><i class="bi bi-box-arrow-up-right me-1"></i>Full Page Form</a>
+                            <button class="btn btn-primary px-4" type="submit">Create Account</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="custom-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <img src="Images/menu-bar.png" alt="Company Logo" height="36" style="filter: brightness(0) invert(1);">
+                        <span class="footer-brand">NexusWave Technologies</span>
+                    </div>
+                    <p class="text-secondary small mb-3">
+                        Modern enterprise software solutions delivering performant, scalable, and responsive containerized experiences worldwide.
+                    </p>
+                    <div class="d-flex gap-3 text-secondary">
+                        <a href="#" class="text-light"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-light"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-light"><i class="bi bi-github"></i></a>
+                        <a href="#" class="text-light"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h6 class="text-white fw-bold mb-3">Navigation</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="footer-link">Home</a></li>
+                        <li><a href="#about" class="footer-link">About Us</a></li>
+                        <li><a href="#gallery" class="footer-link">Media Gallery</a></li>
+                        <li><a href="#team" class="footer-link">Meet Staff</a></li>
+                        <li><a href="#careers" class="footer-link">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h6 class="text-white fw-bold mb-3">Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="registration.html" class="footer-link">Registration</a></li>
+                        <li><a href="#" class="footer-link" data-bs-toggle="modal" data-bs-target="#loginModal">Portal Login</a></li>
+                        <li><a href="#" class="footer-link">Documentation</a></li>
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h6 class="text-white fw-bold mb-3">Stay Updated</h6>
+                    <p class="text-secondary small mb-3">Subscribe to our newsletter for weekly product updates and announcements.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Enter your email">
+                        <button class="btn btn-primary" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary my-4 opacity-25">
+            <div class="d-flex flex-wrap justify-content-between align-items-center small text-secondary">
+                <span>&copy; 2026 NexusWave Technologies Inc. All rights reserved.</span>
+                <span>Built with Bootstrap 5 &amp; Containerized on Docker</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <!-- Application JavaScript -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // 1. Dropdown Selection logic for Login Type
+            const loginForm = document.querySelector("#loginForm");
+            const loginAlert = document.querySelector("#loginAlert");
+            const ddRoleItems = document.querySelectorAll("#ddItype .dropdown-item");
+            const inputItype = document.querySelector("#Itype");
+            const selectedRoleText = document.querySelector("#selectedRoleText");
+
+            if (ddRoleItems && inputItype && selectedRoleText) {
+                ddRoleItems.forEach(item => {
+                    item.addEventListener("click", (ev) => {
+                        ev.preventDefault();
+                        const value = item.getAttribute("data-itype");
+                        inputItype.value = value;
+                        selectedRoleText.textContent = item.textContent.trim();
+                        
+                        // Update active state in dropdown
+                        ddRoleItems.forEach(i => i.classList.remove("active"));
+                        item.classList.add("active");
+                    });
+                });
+            }
+
+            // 2. Login Form Submission Handler
+            if (loginForm) {
+                loginForm.addEventListener("submit", (ev) => {
+                    ev.preventDefault(); // Prevent standard page reload
+
+                    if (!loginForm.checkValidity()) {
+                        ev.stopPropagation();
+                        loginForm.classList.add("was-validated");
+                    } else {
+                        loginAlert.classList.remove("d-none");
+                        loginForm.classList.remove("was-validated");
+                        loginForm.reset();
+
+                        // Automatically hide alert after 6 seconds
+                        setTimeout(() => {
+                            loginAlert.classList.add("d-none");
+                        }, 6000);
+                    }
+                });
+            }
+
+            // 3. Registration Modal Form Submission Handler
+            const regForm = document.querySelector("#registrationModalForm");
+            const regAlert = document.querySelector("#registerAlert");
+            if (regForm) {
+                regForm.addEventListener("submit", (ev) => {
+                    ev.preventDefault();
+
+                    if (!regForm.checkValidity()) {
+                        ev.stopPropagation();
+                        regForm.classList.add("was-validated");
+                    } else {
+                        regAlert.classList.remove("d-none");
+                        regForm.classList.remove("was-validated");
+                        regForm.reset();
+
+                        setTimeout(() => {
+                            regAlert.classList.add("d-none");
+                        }, 6000);
+                    }
+                });
+            }
+
+            // 4. Filter / Search open positions table
+            const searchInput = document.querySelector("#roleSearchInput");
+            const tableRows = document.querySelectorAll("#rolesTable tbody tr");
+            if (searchInput && tableRows) {
+                searchInput.addEventListener("input", (e) => {
+                    const query = e.target.value.toLowerCase().trim();
+                    tableRows.forEach(row => {
+                        const rowText = row.textContent.toLowerCase();
+                        if (rowText.includes(query)) {
+                            row.style.display = "";
+                        } else {
+                            row.style.display = "none";
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
